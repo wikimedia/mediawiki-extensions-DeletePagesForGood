@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"deletepagesforgood-extensionname": "صفحے ہمیشہ کیتے مٹاؤ",
+	"deletepagesforgood-desc": "ہر صفحے تے نواں مٹاوݨ ٹیب رلا کے ورتن آلیاں کوں ڈیٹابیس توں صفحے مستقل مٹاوݨ دی اجازت ݙیندی ہے",
+	"deletepagesforgood-deletepagetitle": "\"$1\" مستقل مٹاؤ",
+	"deletepagesforgood-delete_permanently": "صفحہ مستقل مٹاؤ",
+	"deletepagesforgood-del_impossible": "ایہ صفحہ مستقل مٹایا کائنی ونڄ سڳدا",
+	"deletepagesforgood-ask_deletion": "کیا تساں یقینی وے، تساں ایہ صفحہ مستقل مٹاوݨا چاہندے وے؟ سارے ورژن تے لاگ اندراج مٹا ݙتے ویسن۔ مکمل تھیوݨ دے بعد ایں عمل کوں واپس کرݨ دا کُئی موقع کائنی۔",
+	"deletepagesforgood-yes": "ہا",
+	"deletepagesforgood-del_done": "صفحہ مستقل مٹا ݙتا ڳئے۔",
+	"deletepagesforgood-log-comment": "صفحہ مستقل مٹیا",
+	"right-deleteperm": "صفحے مستقل طور تے مٹاوو",
+	"action-deleteperm": "صفحے مستقل مٹاؤ"
+}
